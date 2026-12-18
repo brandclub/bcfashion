@@ -103,7 +103,7 @@
      * ------------------------------------------------------ */
     const ssFinalCountdown = function () {
 
-        const finalDate = '2024/11/07';
+        const finalDate = '2027/12/18';
 
         $('.counter').countdown(finalDate)
             .on('update.countdown finish.countdown', function (event) {
